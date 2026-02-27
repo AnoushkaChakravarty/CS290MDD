@@ -1,0 +1,35 @@
+song "Happy Demo":
+  tempo: 120
+  time: 4/4
+
+  track "melody":
+    C4 quarter
+    D4 quarter
+    E4 quarter
+    F4 quarter
+    G4 half
+    rest half
+    repeat 2:
+      A4 eighth
+      G4 eighth
+    F4 quarter
+    E4 quarter
+    D4 quarter
+    C4 half
+    rest half
+
+  track "bass":
+    C3 whole
+    F3 whole
+    G3 whole
+    C3 whole
+
+  track "drums":
+    C2 quarter   # kick
+    rest quarter
+    D2 quarter   # snare
+    rest quarter
+    C2 quarter   # kick
+    rest quarter
+    D2 quarter   # snare
+    rest quarter

@@ -1,0 +1,28 @@
+# Virtual environments
+vibe-290-mdd/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temporary MIDI files generated at runtime
+*.mid
+*.midi
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+
+# Egg / distribution
+*.egg-info/
+dist/
+build/

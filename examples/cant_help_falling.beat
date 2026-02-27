@@ -1,0 +1,67 @@
+song "Cant Help Falling in Love (treble excerpt)":
+  tempo: 72
+  time: 6/8
+
+  track "treble":
+    repeat 2:
+      # m1: D (dotted quarter), A (dotted quarter)
+      D4 quarter tie
+      D4 eighth
+      A4 quarter tie
+      A4 eighth
+
+      # m2: D (half), rest (eighth), E (16th), F# (16th)
+      D4 half
+      rest eighth
+      E4 sixteenth
+      F#4 sixteenth
+
+      # m3: G (dotted quarter), F# (dotted quarter)
+      G4 quarter tie
+      G4 eighth
+      F#4 quarter tie
+      F#4 eighth
+
+      # m4: E held (dotted quarter tied to quarter) + A (eighth)
+      E4 half tie
+      E4 eighth
+      A3 eighth
+
+      # m5: B (dotted quarter), C# (dotted quarter)
+      B3 quarter tie
+      B3 eighth
+      C#4 quarter tie
+      C#4 eighth
+
+      # m6: D (dotted quarter), then E F# G (eighths)
+      D4 quarter tie
+      D4 eighth
+      E4 eighth
+      F#4 eighth
+      G4 eighth
+
+      # m7: F# (dotted quarter), E (dotted quarter)
+      F#4 quarter tie
+      F#4 eighth
+      E4 quarter tie
+      E4 eighth
+
+      # m8: D (dotted half)
+      D4 half tie
+      D4 quarter
+
+    # m17
+    C#4 quarter
+    F#4 quarter
+    A4 eighth
+    C#5 eighth
+
+    # m18: B (dotted half)
+    B4 half tie
+    B4 quarter
+
+    # m19 (as far as visible)
+    C#4 quarter
+    F#4 quarter
+    A4 eighth
+    C#5 eighth
